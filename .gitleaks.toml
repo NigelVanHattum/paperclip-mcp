@@ -1,0 +1,4 @@
+title = "paperclip-mcp gitleaks config"
+
+[extend]
+useDefault = true

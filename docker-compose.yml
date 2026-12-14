@@ -1,0 +1,11 @@
+services:
+  paperclip-mcp:
+    image: ghcr.io/nigelvanhattum/paperclip-mcp:latest
+    build: .
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    # Configure via .env (create from .env.example).
+    env_file:
+      - path: .env
+        required: false
